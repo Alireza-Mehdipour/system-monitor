@@ -1,0 +1,9 @@
+# Ignore logs and temp files
+*.log
+*.tmp
+
+# Ignore environment files
+.env
+
+# Ignore compiled binaries
+*.out
